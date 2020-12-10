@@ -1,5 +1,4 @@
-
-	 # Trabajo practico Final de Complegidad de algoritmo y estructuras de datos 
+# Trabajo practico Final de Complejidad de algoritmo y estructuras de datos 
 
 
 ### Nombre y Apellido: Alexis Redes Huerta 
