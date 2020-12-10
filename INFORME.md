@@ -2,10 +2,10 @@
 
 
 ### Nombre y Apellido: Alexis Redes Huerta 
-Comision 5
+Comisión 5
 ### Dni: 43256520
 ### Profesor: Alejandro Fontan 
-### Materia :Complegidad de algoritmo y estructura de datos 
+### Materia :Complejidad de algoritmo y estructura de datos 
 ## Juego de conquista planetaria
 
 
@@ -36,7 +36,7 @@ En el tercer punto se resuelve la consulta 2 la cual consiste en devolver la can
 
 
 
-En el cuarto punto se resuelve la consulta 3 esta plantea el retornar el promedio poblacional que existe en los niveles del árbol. Esta fue resuelta con la misma idea y estructura de la resolución de la consulta 2, con un recorrido por niveles, este en cada nivel de el árbol iba sumando todas las poblaciones de cada planeta de ese nivel y luego se la dividía por la cantidad de planetas que eran, asi se conseguía un promedio de cada nivel del árbol.
+En el cuarto punto se resuelve la consulta 3 esta plantea el retornar el promedio poblacional que existe en los niveles del árbol. Esta fue resuelta con la misma idea y estructura de la resolución de la consulta 2, con un recorrido por niveles, este en cada nivel de el árbol iba sumando todas las poblaciones de cada planeta de ese nivel y luego se la dividía por la cantidad de planetas que eran, así se conseguía un promedio de cada nivel del árbol.
 
 
 
